@@ -13,6 +13,16 @@
         </div>
       <% end %>
 
+      <div>
+        <%= f.label :first_name %>
+        <%= f.text_field :first_name, autocomplete: "off" %>
+      </div>
+
+      <div>
+        <%= f.label :last_name %>
+        <%= f.text_field :last_name, autocomplete: "off" %>
+      </div>
+
       <%= f.submit t("devise.invitations.new.submit_button"), class: "w-full" %>
     <% end %>
   </div>

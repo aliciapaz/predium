@@ -11,6 +11,11 @@ module Users
 
     private
 
+    # Names are NOT NULL but optional here; the invitee replaces the placeholder on acceptance.
+    def invite_params
+      super.compact_blank.with_defaults(User::PLACEHOLDER_NAME)
+    end
+
     def require_super_admin
       head(:forbidden) unless current_user.super_admin?
     end
