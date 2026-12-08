@@ -11,7 +11,7 @@ en:
       recycling:
         name: "Recycling"
         scoring:
-          low: "No regular recycling practices."
+          low: "Recycling practices on the farm are absent or very scarce."
           medium: "Partial recycling in some areas of the farm."
           high: "A high share of the farm's natural resources is recycled through different mechanisms."
       interactions:
@@ -20,28 +20,30 @@ en:
         scoring:
           low: "Not all components are present and no clear interactions are observed."
           medium: "All components exist, but without a design that makes them clearly interact. Partial interactions."
-          high: "All components are part of a design that establishes concrete, beneficial interactions."
+          high: "All components are part of a design, with varying levels of beneficial interactions."
       soil_management:
         name: "Ecological soil management"
         chart_label: "Soil management"
+        description: "Examples of protection structures: infiltration ditches, contour lines, terraces."
         scoring:
-          low: "No soil conservation practices and no systematic additions of organic matter."
-          medium: "Limited soil conservation practices and occasional applications of organic matter."
-          high: "Defined soil protection and conservation structures and ongoing applications of organic matter."
+          low: "Soil conservation practices and additions of organic matter are absent or very scarce."
+          medium: "Soil conservation practices and occasional applications of organic matter."
+          high: "Soil protection and conservation structures and practices, with systematic applications of organic matter on varying shares of the farm area."
       pest_management:
         name: "Ecological pest and disease management"
         chart_label: "Pests and diseases"
+        description: "Within 4-7: 4 when pesticides are used in combination; 5, 6 and 7 by the level of ecological control practices."
         scoring:
-          low: "No ecological management and control practices."
+          low: "Ecological management and control practices are absent or very scarce, and agrochemicals are used often."
           medium: "A moderate level of ecological control practices, sometimes combined with pesticides."
           high: "Pest control is based entirely on an agroecological strategy."
       traditional_knowledge:
         name: "Cultural foundations and traditional knowledge in managing the system"
         chart_label: "Traditional knowledge"
         scoring:
-          low: "No identifiable traditional practices in the system."
+          low: "Identifiable traditional practices in the system are absent or very scarce."
           medium: "A moderate level of traditional practices consistent with agroecological principles."
-          high: "Traditional practices are central to managing the farm and form the basis of the production strategy."
+          high: "Traditional practices are central to managing the farm and are a key component of the production strategy."
 
     # ── L1 categories ─────────────────────────────────────
     categories:
@@ -75,21 +77,22 @@ en:
       soil_coverage:
         name: "Soil coverage"
         scoring:
-          low: "Bare soil, <20% cover."
-          medium: "Soil covered up to 60% by residue, leaf litter, or living cover."
+          low: "Bare soil or <40% cover."
+          medium: "Soil 40 to 80% covered by residue, leaf litter, or living cover."
           high: "More than 80% of the soil with living or dead cover."
       soil_erosion:
         name: "Soil erosion"
         scoring:
-          low: "Severe erosion: soil washing away, gullies and rills present."
-          medium: "Visible erosion, but still low or moderate."
-          high: "No signs of erosion."
+          low: "Severe erosion: obvious soil loss, rills and gullies present."
+          medium: "Visible erosion of low or moderate magnitude."
+          high: "Minimal or no signs of erosion."
       compaction:
         name: "Compaction"
+        description: "Measured by pushing a thin, pointed metal rod into the soil."
         scoring:
-          low: "Compacted: very hard to push a metal rod in."
-          medium: "A metal rod goes in with difficulty and only to a certain depth."
-          high: "Spongy, uncompacted soil that is easy to penetrate."
+          low: "Highly compacted, very hard to penetrate."
+          medium: "The rod goes in with difficulty and only to a certain depth."
+          high: "Spongy, uncompacted soil; the rod goes deep easily."
       infiltration:
         name: "Infiltration"
         scoring:
@@ -98,22 +101,24 @@ en:
           high: "Water infiltrates easily."
       soil_depth:
         name: "Effective soil depth"
+        description: "The depth plant roots can reach without major obstacles."
         scoring:
-          low: "Subsoil almost exposed. (Effective depth <10cm)"
-          medium: "Shallow soil. (Effective depth between 10 and 30cm)"
-          high: "Deep soil. (Effective depth > 40cm)"
+          low: "Effective depth <15 cm."
+          medium: "Effective depth between 15 and 30 cm."
+          high: "Effective depth >30 cm."
       soil_structure:
         name: "Soil structure"
         scoring:
           low: "Powdery soil that breaks apart with no visible granules."
           medium: "Loose soil with few granules that break under light pressure."
-          high: "Friable, granular soil; aggregates keep their shape under light pressure."
+          high: "Crumbly, granular soil; aggregates keep their shape under light pressure."
       clod_stability:
         name: "Clod stability"
+        description: "Take an air-dried clod the size of a hazelnut (1 to 2 cm) and gently drop it into a glass of water without stirring. Watch for 5 minutes."
         scoring:
-          low: "Clod falls apart quickly when exposed to water."
-          medium: "Clod holds up moderately when exposed to water."
-          high: "Clod keeps its shape when exposed to water."
+          low: "The clod falls almost completely apart within the first 30 seconds."
+          medium: "After 5 minutes the clod has lost part of its shape (crumbling at the edges or breaking into pieces) but is still recognizable."
+          high: "After 5 minutes the clod keeps its shape; the water may turn a little cloudy, but the clod stays whole."
       color_and_smell:
         name: "Color and smell"
         scoring:
@@ -123,27 +128,28 @@ en:
       root_development:
         name: "Root development"
         scoring:
-          low: "Poorly developed, diseased, short roots."
-          medium: "Roots with limited growth; a moderate amount of fine roots is visible."
+          low: "Poorly developed, weak, short roots."
+          medium: "Roots of moderate quantity and length."
           high: "Fine and thick roots with good growth, healthy and deep."
       residue_condition:
         name: "Residue condition"
         scoring:
           low: "Organic residue present that does not decompose or decomposes very slowly."
-          medium: "Last year's residue still present and decomposing."
+          medium: "Residue persists, still decomposing."
           high: "Residue at various stages of decomposition, with a large share already incorporated into the soil."
       biological_activity:
-        name: "Biological activity"
+        name: "Biological activity: soil fauna observation"
         scoring:
-          low: "No signs of biological activity and no organisms present (earthworms, arthropods, etc.)."
-          medium: "Signs of biological activity, some earthworms and arthropods present."
-          high: "High biological activity, abundant earthworms and arthropods present."
+          low: "Few or no signs of biological activity, e.g. earthworms, arthropods."
+          medium: "Moderate biological activity, including earthworms and arthropods."
+          high: "Abundant biological activity, including earthworms and arthropods."
       organic_matter:
-        name: "Organic matter"
+        name: "Biological activity: hydrogen peroxide test"
+        description: "Put 1 tablespoon of crumbled soil in a clear glass. Add 2 tablespoons of pharmacy hydrogen peroxide (3%, 10 volumes). Watch for 1 minute without stirring."
         scoring:
-          low: "Weak signs of organic matter, low reaction to hydrogen peroxide."
-          medium: "Organic matter present, moderate reaction to hydrogen peroxide."
-          high: "Abundant organic matter, strong reaction to hydrogen peroxide."
+          low: "No bubbles, or only a few isolated bubbles."
+          medium: "Continuous bubbling with a thin layer of foam (under 1 cm)."
+          high: "Abundant foam rising more than 1 cm; a fizzing sound may be heard."
       # soil_management
       crop_rotation:
         name: "Crop rotation"
