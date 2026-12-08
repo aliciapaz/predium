@@ -13,10 +13,33 @@ RSpec.describe("Users::Invitations", type: :request) do
       expect(response).to(have_http_status(:forbidden))
     end
 
-    it "lets super admins create accounts" do
+    it "lets super admins create accounts with the names they enter" do
       sign_in create(:user, :super_admin)
 
       expect { post(user_invitation_path, params: params) }.to(change(User, :count).by(1))
+      expect(User.find_by(email: "peer@example.com")).to(have_attributes(first_name: "Peer", last_name: "User"))
+    end
+
+    [{}, { first_name: "", last_name: "" }].each do |names|
+      it "invites by email alone, leaving the name for the invitee (#{names.inspect})" do
+        sign_in create(:user, :super_admin)
+
+        post(user_invitation_path, params: { user: { email: "solo@example.com", **names } })
+
+        expect(User.find_by(email: "solo@example.com")).to(have_attributes(**User::PLACEHOLDER_NAME))
+      end
+    end
+  end
+
+  describe "GET /users/invitation/new" do
+    it "asks for the invitee's name" do
+      sign_in create(:user, :super_admin)
+
+      get new_user_invitation_path
+      page = Nokogiri::HTML(response.body)
+
+      expect(page.at_css('input[name="user[first_name]"]')).to(be_present)
+      expect(page.at_css('input[name="user[last_name]"]')).to(be_present)
     end
   end
 
