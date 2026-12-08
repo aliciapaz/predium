@@ -43,7 +43,7 @@ en:
         scoring:
           low: "Identifiable traditional practices in the system are absent or very scarce."
           medium: "A moderate level of traditional practices consistent with agroecological principles."
-          high: "Traditional practices are central to managing the farm and are a key component of the production strategy."
+          high: "Traditional practices are important in managing the farm and are an important component of the production strategy."
 
     # ── L1 categories ─────────────────────────────────────
     categories:
@@ -114,7 +114,7 @@ en:
           high: "Crumbly, granular soil; aggregates keep their shape under light pressure."
       clod_stability:
         name: "Clod stability"
-        description: "Take an air-dried clod the size of a hazelnut (1 to 2 cm) and gently drop it into a glass of water without stirring. Watch for 5 minutes."
+        description: "Take an air-dried clod the size of a hazelnut (1 to 2 cm) and gently lower it into a glass of water without stirring. Watch for 5 minutes."
         scoring:
           low: "The clod falls almost completely apart within the first 30 seconds."
           medium: "After 5 minutes the clod has lost part of its shape (crumbling at the edges or breaking into pieces) but is still recognizable."
